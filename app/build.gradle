@@ -1,10 +1,11 @@
 plugins {
     id 'com.android.application'
+    id 'com.mappls.services.android'
 }
 
 android {
     namespace 'com.whitehat6389.portfolio'
-    compileSdk 35
+    compileSdk 36
 
     defaultConfig {
         applicationId 'com.whitehat6389.portfolio'
@@ -13,4 +14,9 @@ android {
         versionCode 1
         versionName '1.0'
     }
+}
+
+dependencies {
+    implementation platform('com.mappls.sdk:mappls-bom:2.0.4')
+    implementation 'com.mappls.sdk:mappls-android-sdk'
 }
